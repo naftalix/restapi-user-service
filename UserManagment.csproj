@@ -24,7 +24,7 @@
     <PackageReference Include="JsonModelBinder" Version="2.1.1" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="5.2.0" />
     <PackageReference Include="Microsoft.AspNetCore.StaticFiles" Version="2.2.0" />
-    <PackageReference Include="AutoMapper" Version="9.0.0" />
+    <PackageReference Include="AutoMapper" Version="15.1.1" />
   </ItemGroup>
   <ItemGroup>
 
